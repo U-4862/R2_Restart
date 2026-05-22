@@ -1,0 +1,5 @@
+{
+    "stm32.selectedChip": "STM32F427IIHX",
+    "stm32-for-vscode.openOCDPath": false,
+    "stm32-for-vscode.makePath": false
+}
